@@ -1,4 +1,3 @@
-// plugin.js
 export default class OpenDyslexicPlugin {
   constructor(api) {
     this.api = api;
@@ -7,7 +6,6 @@ export default class OpenDyslexicPlugin {
   onEnable() {
     this.api.addBrowserClass('opendyslexic-mode');
     
-    // Embed the font directly as Base64 so it works completely offline!
     const fontCSS = `
       @font-face {
         font-family: 'OpenDyslexic';
