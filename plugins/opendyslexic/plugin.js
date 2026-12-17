@@ -1,3 +1,4 @@
+// plugins.js
 export default class OpenDyslexicPlugin {
   constructor(api) {
     this.api = api;
